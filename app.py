@@ -67,7 +67,7 @@ def risk_alert(rainfall, humidity, temperature):
 # ==============================
 st.set_page_config(page_title="Smart Farming Advisor", page_icon="🌾", layout="wide")
 
-st.title("🌾 Real-World Smart Farming Advisor")
+st.title("🌾 Smart Farming Advisor")
 st.caption("AI-powered crop & fertilizer recommendations for Indian farmers")
 
 st.divider()
@@ -137,3 +137,4 @@ if st.button("🌱 Get Recommendations", use_container_width=True):
 
     st.divider()
     st.caption("🌱 Smart farming improves yield, reduces cost, and protects soil health.")
+
